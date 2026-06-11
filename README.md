@@ -1,16 +1,28 @@
-## Hi there 👋
+# Lucas Corrêa Tomm
 
-<!--
-**Lucas-Tomm/Lucas-Tomm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante do 2º ano do Ensino Médio Técnico em Desenvolvimento de Sistemas na Escola SESI de Referência - Moinho, em Joinville-SC.
 
-Here are some ideas to get you started:
+Busco uma oportunidade como Jovem Aprendiz, com interesse principal em tecnologia, suporte, automações, inteligência artificial e áreas administrativas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Atualmente estudando
+
+* Lógica de programação
+* Git e GitHub
+* MySQL e banco de dados
+* n8n e automações
+* Integração com APIs
+* Inteligência Artificial aplicada aos estudos
+* Desenvolvimento de sistemas
+
+## Projetos e estudos
+
+Estou organizando meus estudos e projetos iniciais neste perfil, com foco em desenvolvimento de sistemas, automações e aprendizado prático.
+
+Meu principal repositório de estudos:
+
+* [Estudos e Conhecimentos](https://github.com/Lucas-Tomm/estudos-e-conhecimentos)
+
+## Contato
+
+* LinkedIn: https://www.linkedin.com/in/lucas-correa-tomm-b8a917372/
+* E-mail: lucascorreatomm@gmail.com
