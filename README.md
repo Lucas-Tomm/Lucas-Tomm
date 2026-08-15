@@ -32,16 +32,11 @@ Tenho interesse em desenvolvimento web, automação, integração de APIs e IA, 
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge" alt="JSON" />
   <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/HTML-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-111827?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
   <img src="https://img.shields.io/badge/IA%20%2F%20Prompt%20Engineering-1D4ED8?style=for-the-badge&logo=openai&logoColor=white" alt="IA / Prompt Engineering" />
-</p>
-
-## Atualmente estudando
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
 ## Projetos em destaque
