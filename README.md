@@ -39,6 +39,14 @@ Tenho interesse em desenvolvimento web, automação, integração de APIs e IA, 
   <img src="https://img.shields.io/badge/IA%20%2F%20Prompt%20Engineering-1D4ED8?style=for-the-badge&logo=openai&logoColor=white" alt="IA / Prompt Engineering" />
 </p>
 
+## Atualmente estudando
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-111827?style=for-the-badge&logo=csharp&logoColor=239120" alt="C#" />
+</p>
+
 ## Projetos em destaque
 
 - [**Estudos e Conhecimentos**](https://github.com/Lucas-Tomm/estudos-e-conhecimentos) - repositório de estudos, automações com n8n, APIs, JSON e testes práticos com IA.
