@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Lucas Corrêa Tomm banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040812" />
+      <stop offset="55%" stop-color="#071C33" />
+      <stop offset="100%" stop-color="#0C4A7A" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03101E" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#0A2440" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#03101E" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="240" rx="18" fill="url(#bg)" />
+
+  <path d="M0 190C110 176 182 204 300 196C420 188 478 160 600 168C720 176 772 206 894 198C1018 190 1086 166 1200 176V240H0V190Z" fill="url(#wave)" opacity="0.92" />
+  <path d="M0 198C118 186 190 212 306 206C426 200 488 178 600 184C720 190 780 214 900 208C1020 202 1090 180 1200 188" fill="none" stroke="#123A66" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+
+  <text x="600" y="108" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Lucas Corrêa Tomm</text>
+  <text x="600" y="146" text-anchor="middle" fill="#D7E6FA" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500">Desenvolvimento de Sistemas | Automação | APIs | IA</text>
+</svg>

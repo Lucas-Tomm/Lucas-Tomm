@@ -1,29 +1,5 @@
 <div align="center">
-  <svg width="100%" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lucas Corrêa Tomm banner">
-    <defs>
-      <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="#050B16" />
-        <stop offset="52%" stop-color="#0B1F3A" />
-        <stop offset="100%" stop-color="#123A66" />
-      </linearGradient>
-      <linearGradient id="wave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="#07111F" stop-opacity="0.10" />
-        <stop offset="50%" stop-color="#0F2E57" stop-opacity="0.28" />
-        <stop offset="100%" stop-color="#0B1F3A" stop-opacity="0.10" />
-      </linearGradient>
-    </defs>
-    <rect width="1200" height="170" rx="18" fill="url(#bg)" />
-    <path d="M0 132C120 118 188 146 300 136C420 126 474 104 590 114C708 124 748 148 872 138C980 130 1052 106 1200 120V170H0V132Z" fill="url(#wave)" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0 0; -10 0; 0 0" dur="18s" repeatCount="indefinite" />
-    </path>
-    <path d="M0 140C132 126 204 152 318 144C438 136 502 118 612 126C724 134 770 154 892 146C1000 140 1080 118 1200 128V170H0V140Z" fill="#08172A" opacity="0.65" />
-    <text x="600" y="88" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">
-      Lucas Corrêa Tomm
-    </text>
-    <text x="600" y="124" text-anchor="middle" fill="#D9E8FF" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500">
-      Desenvolvimento de Sistemas | Automação | APIs | IA
-    </text>
-  </svg>
+  <img src="./assets/profile-banner.svg" alt="Lucas Corrêa Tomm banner" width="100%" />
 
   <table align="center">
     <tr>
