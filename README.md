@@ -53,5 +53,5 @@ Tenho interesse em desenvolvimento web, automação, integração de APIs e IA, 
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/lucas-correa-tomm-b8a917372/
+- LinkedIn: www.linkedin.com/in/lucas-corrêa-tomm-b8a917372
 - E-mail: lucascorreatomm@gmail.com
